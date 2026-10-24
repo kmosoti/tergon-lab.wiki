@@ -1,1 +1,1 @@
-Welcome to the tergon-lab wiki!
+# Tergon Lab
