@@ -30,4 +30,4 @@ Predeclare compute budget, data order, success threshold, and stopping rule. New
 defaults need a useful comparative result; failed hypotheses remain valid reports.
 
 ---
-Published from [source commit e752434f73648fe463e06ee327d794287320588c](https://github.com/kmosoti/tergon-lab/tree/e752434f73648fe463e06ee327d794287320588c/docs/wiki).
+Published from [source commit 53cb3157e702bdd2a736158bde93808599ca7a39](https://github.com/kmosoti/tergon-lab/tree/53cb3157e702bdd2a736158bde93808599ca7a39/docs/wiki).
