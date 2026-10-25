@@ -35,4 +35,4 @@ components. Historical sources and exact files are linked in the repository's
 [archive record](https://github.com/kmosoti/tergon-lab/tree/main/research/history).
 
 ---
-Published from [source commit 66b84af7750366f77ee157a31aaa9ef289dc8cfb](https://github.com/kmosoti/tergon-lab/tree/66b84af7750366f77ee157a31aaa9ef289dc8cfb/docs/wiki).
+Published from [source commit e752434f73648fe463e06ee327d794287320588c](https://github.com/kmosoti/tergon-lab/tree/e752434f73648fe463e06ee327d794287320588c/docs/wiki).

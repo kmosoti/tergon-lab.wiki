@@ -41,4 +41,4 @@ state the surrogate explicitly and test it independently; a finite-difference
 check of the discontinuous quantizer cannot validate a chosen surrogate.
 
 ---
-Published from [source commit 66b84af7750366f77ee157a31aaa9ef289dc8cfb](https://github.com/kmosoti/tergon-lab/tree/66b84af7750366f77ee157a31aaa9ef289dc8cfb/docs/wiki).
+Published from [source commit e752434f73648fe463e06ee327d794287320588c](https://github.com/kmosoti/tergon-lab/tree/e752434f73648fe463e06ee327d794287320588c/docs/wiki).

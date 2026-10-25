@@ -1,16 +1,16 @@
 {
   "files": {
-    "Architecture.md": "a41be7f95eaf3ceb94b17534ebfb3709269df109f26a90312f5f447039bc28c9",
-    "Component-development.md": "0a8e38d52e62527074b695a2add1c99bfa69cdbfb54f2e7590c85504ba4c8ad2",
-    "Findings.md": "f243ad15b3ffa6509b97a5fbd6c9e1849e53641be50db4e0cc787fdb625a63d6",
-    "GitHub-App-setup.md": "b31f655cfc8abb195898ecb1477a264f94b74001780586e15ad1bab5401b5220",
-    "Hardware-profiling.md": "ee630e5e85cad7a10cd26b20eb3ad6fe1f751f940536236ca9943105a805ce4d",
-    "Home.md": "e5ac034c8fcb0c665a3d4e4f3dde73b09312b7dcdfad6d04e09c8acdec55f6f9",
-    "Mathematics.md": "f1a15b6d7c981f892be2a29c1a921257a6df28b74633ccde706c5bbf483a7e66",
-    "References.md": "e5f83a500b4992f36f98a097ff5baf98e90a3c0eec795f249f02e86f2cb57a14",
-    "Reproduce-experiments.md": "e4d44a9e8a8012a7555b5f0ee51d1d9c7005f4e0a826250256240c07dc2c8156",
-    "Wiki-contributions.md": "330f70fa904b6eaa13926ec8ed712867816c1c0ff75c921dae2295b29a5ecf3e"
+    "Architecture.md": "c09e00ace241f54f7e67a869ac32ae534f2403f9831f33a1caa6598cc4d10652",
+    "Component-development.md": "28781caad878dc211883a491856b1442d051e0cb261377e7cf7aa73f689bb9cb",
+    "Findings.md": "08c99297c9f2be53dc6671e10fc350f703f9ba70f323bbff11915cb14d23ce07",
+    "GitHub-App-setup.md": "a8c45f75d11aca81aa6b932f1170815513e1f11a3c3817756fc90fc453c1f65c",
+    "Hardware-profiling.md": "6f06ecd8840e1cdc2cff07f1b5807f1f359abf1bb42bfe19db065f478c95c2a4",
+    "Home.md": "1df425939d8473be5defd9bd84ca155ee905e14e1def6de12dcde2e7c2330cc4",
+    "Mathematics.md": "81dd001893dcfc02c41c7d0405da1a0ff9a2109752a11f2b877027e4b6da8641",
+    "References.md": "b8c2b363b4ddc141f41b3cf012014addf30a73222cd1e9b743ade0d44435740e",
+    "Reproduce-experiments.md": "2271865a9e374a0332aa9fec5605c0268ef5ccf522fc869ce7e8d3a61b463265",
+    "Wiki-contributions.md": "b707d40b80a66e5814e90c5b2ffed9ce4176a00b913f94dd3c94648d2c86c84a"
   },
   "schema": 1,
-  "source_revision": "66b84af7750366f77ee157a31aaa9ef289dc8cfb"
+  "source_revision": "e752434f73648fe463e06ee327d794287320588c"
 }
