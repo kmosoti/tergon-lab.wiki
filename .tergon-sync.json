@@ -1,0 +1,16 @@
+{
+  "files": {
+    "Architecture.md": "a41be7f95eaf3ceb94b17534ebfb3709269df109f26a90312f5f447039bc28c9",
+    "Component-development.md": "0a8e38d52e62527074b695a2add1c99bfa69cdbfb54f2e7590c85504ba4c8ad2",
+    "Findings.md": "f243ad15b3ffa6509b97a5fbd6c9e1849e53641be50db4e0cc787fdb625a63d6",
+    "GitHub-App-setup.md": "b31f655cfc8abb195898ecb1477a264f94b74001780586e15ad1bab5401b5220",
+    "Hardware-profiling.md": "ee630e5e85cad7a10cd26b20eb3ad6fe1f751f940536236ca9943105a805ce4d",
+    "Home.md": "e5ac034c8fcb0c665a3d4e4f3dde73b09312b7dcdfad6d04e09c8acdec55f6f9",
+    "Mathematics.md": "f1a15b6d7c981f892be2a29c1a921257a6df28b74633ccde706c5bbf483a7e66",
+    "References.md": "e5f83a500b4992f36f98a097ff5baf98e90a3c0eec795f249f02e86f2cb57a14",
+    "Reproduce-experiments.md": "e4d44a9e8a8012a7555b5f0ee51d1d9c7005f4e0a826250256240c07dc2c8156",
+    "Wiki-contributions.md": "330f70fa904b6eaa13926ec8ed712867816c1c0ff75c921dae2295b29a5ecf3e"
+  },
+  "schema": 1,
+  "source_revision": "66b84af7750366f77ee157a31aaa9ef289dc8cfb"
+}
